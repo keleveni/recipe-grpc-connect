@@ -1,0 +1,4 @@
+[tools]
+node = "26"
+# pnpm-lock.yaml が lockfileVersion 9.0 なので pnpm 10 系に固定
+pnpm = "10"
